@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Sahi Daam Co.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sahi Daam Co.</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="contact-section">
+      <div class="contact-box">
+        <h2>Get in Touch</h2>
+        <p>Have a question or feedback? Fill out the form below — we’d love to hear from you!</p>
+        
+        <form id="contactForm">
+          <div class="name-email-group">
+            <div class="form-field">
+              <label for="name">Name:</label>
+              <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email:</label>
+              <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+          </div>
+
+          <label for="message">Message:</label>
+          <textarea id="message" rows="5" placeholder="Type your message here..." required></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+
+        <p id="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Sahi Daam Co. | Empowering Fair Prices for Everyone</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
